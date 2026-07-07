@@ -33,6 +33,8 @@ streamlit run app.py
 ```
 Then open the URL Streamlit prints (usually `http://localhost:8501`).
 
+live link https://salesdashboard-chk8yfujo77qeuujyg97yn.streamlit.app/
+
 ## Deploy it online (free, one click)
 > Note: **GitHub Pages cannot host Streamlit apps** — GitHub Pages only serves static
 > HTML/CSS/JS, and Streamlit needs a running Python server. The equivalent one-click,
